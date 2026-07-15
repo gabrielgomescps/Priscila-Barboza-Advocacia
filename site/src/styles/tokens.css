@@ -1,0 +1,10 @@
+:root {
+  --color-dark: #16130E;
+  --color-gold: #BE9B5C;
+  --color-gold-light: #D9BC85;
+  --color-bg: #F7F3EB;
+  --color-paper: #FFFCF5;
+  --color-text: #241F16;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Instrument Sans', system-ui, sans-serif;
+}
