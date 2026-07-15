@@ -1,0 +1,11 @@
+.ftr { background: #0E0C08; color: rgba(245,239,227,.72); padding: 58px 0 30px; font-size: 14px; }
+.fgrid { display: grid; gap: 34px; }
+.ftr-h { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--color-gold); margin: 0 0 14px; font-weight: 600; }
+.fnav { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+.f-l { color: rgba(245,239,227,.72); text-decoration: none; cursor: pointer; font-size: 14px; }
+.f-l:hover { color: #D9BC85; }
+.ftr-d { margin: 12px 0 0; font-size: 13.5px; line-height: 1.7; color: rgba(245,239,227,.55); max-width: 320px; }
+.legal { border-top: 1px solid rgba(245,239,227,.14); margin-top: 46px; padding-top: 24px; font-size: 12px; color: rgba(245,239,227,.45); line-height: 1.8; }
+@media (min-width: 920px) {
+  .fgrid { grid-template-columns: 1.6fr 1fr 1fr 1.3fr; }
+}
