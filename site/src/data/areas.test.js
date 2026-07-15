@@ -13,6 +13,12 @@ describe('getArea', () => {
     expect(getArea('inexistente')).toBeNull();
   });
 
+  it('returns null for a slug that collides with a prototype property name', () => {
+    expect(getArea('constructor')).toBeNull();
+    expect(getArea('toString')).toBeNull();
+    expect(getArea('hasOwnProperty')).toBeNull();
+  });
+
   it('exposes the three areas in display order', () => {
     expect(areaOrder).toEqual(['trabalhista', 'civel', 'previdenciario']);
   });

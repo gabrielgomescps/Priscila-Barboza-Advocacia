@@ -67,5 +67,5 @@ export const areas = {
 export const areaOrder = ['trabalhista', 'civel', 'previdenciario'];
 
 export function getArea(slug) {
-  return areas[slug] ?? null;
+  return Object.prototype.hasOwnProperty.call(areas, slug) ? areas[slug] : null;
 }
