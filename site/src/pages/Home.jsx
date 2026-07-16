@@ -114,7 +114,7 @@ export default function Home() {
           <div className="dgrid">
             {depoimentos.map((d) => (
               <Card className="card--depo" key={d.nome}>
-                <div className="depo-q serif">"</div>
+                <div className="depo-q serif">“</div>
                 <p className="depo-x">{d.txt}</p>
                 <figcaption className="depo-a">
                   <span className="depo-n">{d.nome}</span><br />{d.caso}
