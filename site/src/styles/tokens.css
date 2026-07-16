@@ -1,7 +1,12 @@
 :root {
+  /* Golds hue-matched to the champagne tones sampled from the firm's logo
+     (logo mid #DACFA6 / light #F5EABF, hue ~46-48°), darkened as needed
+     for button and text contrast. */
   --color-dark: #16130E;
-  --color-gold: #BE9B5C;
-  --color-gold-light: #D9BC85;
+  --color-gold: #BEA75B;
+  --color-gold-light: #DFCE90;
+  --color-gold-deep: #A5904A;
+  --color-gold-hover: #8A7A42;
   --color-bg: #F7F3EB;
   --color-paper: #FFFCF5;
   --color-text: #241F16;

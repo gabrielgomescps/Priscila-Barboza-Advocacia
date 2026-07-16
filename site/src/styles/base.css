@@ -6,14 +6,30 @@ body {
   color: var(--color-text);
   -webkit-font-smoothing: antialiased;
 }
+/* Blurred courtroom backdrop filling the otherwise-empty page background.
+   Fixed layer (not background-attachment, which mobile Safari ignores);
+   sections with their own solid background paint over it, so it only
+   shows through the beige "empty" areas and never mixes with photos. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: url('../assets/tribunal.jpg') center / cover no-repeat;
+  opacity: 0.13;
+  filter: blur(3px) saturate(0.75);
+  pointer-events: none;
+}
 a { color: var(--color-dark); text-decoration: none; }
 a:hover { color: var(--color-gold); }
+/* Anchor targets (#areas, #contato, #investimento) must clear the fixed header */
+[id] { scroll-margin-top: 90px; }
 .serif { font-family: var(--font-serif); font-weight: 600; }
 .ct { max-width: 1140px; margin: 0 auto; padding: 0 22px; box-sizing: border-box; }
 .sec { padding: 72px 0; }
 .sec-paper { background: var(--color-paper); border-top: 1px solid rgba(22,19,14,.07); border-bottom: 1px solid rgba(22,19,14,.07); }
 .sec-areia { background: #ECE3D0; }
-.eyebrow { letter-spacing: .16em; font-size: 12px; font-weight: 600; text-transform: uppercase; color: #A5854B; margin: 0; }
+.eyebrow { letter-spacing: .16em; font-size: 12px; font-weight: 600; text-transform: uppercase; color: var(--color-gold-deep); margin: 0; }
 .h1 { font-size: clamp(38px,7vw,66px); line-height: 1.05; margin: 14px 0 0; letter-spacing: -.01em; }
 .h2 { font-size: clamp(29px,4.5vw,44px); line-height: 1.1; margin: 12px 0 0; }
 .lead { font-size: 16.5px; line-height: 1.7; color: #57503F; max-width: 660px; margin: 0; }
@@ -21,11 +37,11 @@ a:hover { color: var(--color-gold); }
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 15px 28px; border-radius: 999px; font-weight: 600; font-size: 15px; text-decoration: none; cursor: pointer; border: 0; font-family: inherit; line-height: 1; transition: transform .22s, background .22s, color .22s, border-color .22s; }
 .btn:hover { transform: translateY(-2px); }
 .btn-p { background: var(--color-gold); color: #FFFDF8; }
-.btn-p:hover { background: #8F7440; color: #FFFDF8; }
+.btn-p:hover { background: var(--color-gold-hover); color: #FFFDF8; }
 .btn-d { background: var(--color-dark); color: #F5EFE3; }
 .btn-d:hover { background: #2E2820; color: #F5EFE3; }
 .btn-ol { background: transparent; border: 1px solid rgba(245,239,227,.4); color: #F5EFE3; }
-.btn-ol:hover { border-color: var(--color-gold-light); color: #EFD3A0; }
+.btn-ol:hover { border-color: var(--color-gold-light); color: #F0E3B2; }
 .btn-sm { padding: 11px 18px; font-size: 13px; }
 .w100 { width: 100%; }
 .fx { display: flex; }

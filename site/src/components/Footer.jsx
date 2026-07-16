@@ -12,7 +12,7 @@ export default function Footer() {
     <footer className="ftr">
       <div className="ct fgrid">
         <div>
-          <img src={logo} alt="Barboza Advocacia" style={{ height: 64, width: 'auto', display: 'block', objectFit: 'contain', margin: '0 0 8px -8px' }} />
+          <img src={logo} alt="Barboza Advocacia" style={{ height: 58, width: 'auto', display: 'block', objectFit: 'contain', margin: '0 0 12px -2px' }} />
           <p className="ftr-d">Advocacia trabalhista, cível e previdenciária em {config.cidade} — atendimento presencial e online para todo o Brasil.</p>
           <p className="ftr-d">{config.oab}</p>
         </div>

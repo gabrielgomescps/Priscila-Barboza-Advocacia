@@ -8,10 +8,10 @@
 .hero-note { font-size: 13px; color: rgba(245,239,227,.55); margin: 20px 0 0; }
 
 .hero--area { background: #ECE3D0; color: var(--color-text); padding: 126px 0 66px; }
-.hero--area .eyebrow { color: #A5854B; }
+.hero--area .eyebrow { color: var(--color-gold-deep); }
 
-.hero--mentoria { background: radial-gradient(900px 520px at 12% -14%, rgba(217,188,133,.3), transparent 55%), var(--color-dark); padding: 132px 0 88px; }
-.mbadge { display: inline-flex; padding: 7px 15px; border: 1px solid rgba(217,188,133,.55); border-radius: 999px; color: var(--color-gold-light); font-size: 11.5px; letter-spacing: .15em; text-transform: uppercase; font-weight: 600; }
+.hero--mentoria { background: radial-gradient(900px 520px at 12% -14%, rgba(223,206,144,.3), transparent 55%), var(--color-dark); padding: 132px 0 88px; }
+.mbadge { display: inline-flex; padding: 7px 15px; border: 1px solid rgba(223,206,144,.55); border-radius: 999px; color: var(--color-gold-light); font-size: 11.5px; letter-spacing: .15em; text-transform: uppercase; font-weight: 600; }
 
 @media (max-width: 919px) {
   .hero-bg { width: 100%; left: 0; mask-image: none; -webkit-mask-image: none; object-position: 50% 8%; }
