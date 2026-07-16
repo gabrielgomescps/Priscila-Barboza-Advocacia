@@ -8,7 +8,7 @@ export default function Accordion({ items }) {
     <div className="faq">
       {items.map((item, i) => (
         <div className="fitem" key={item.q}>
-          <button className="fq" onClick={() => setOpenIndex((cur) => (cur === i ? -1 : i))}>
+          <button className="fq" type="button" aria-expanded={openIndex === i} onClick={() => setOpenIndex((cur) => (cur === i ? -1 : i))}>
             <span>{item.q}</span>
             <span className="fplus">{openIndex === i ? '−' : '+'}</span>
           </button>

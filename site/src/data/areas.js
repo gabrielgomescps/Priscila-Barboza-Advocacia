@@ -3,7 +3,7 @@ export const areas = {
     nome: 'Direito Trabalhista',
     tag: 'Para quem trabalha',
     card: 'Demissão, verbas não pagas, horas extras, assédio, trabalho sem registro, acidente de trabalho. Para quem vive do próprio trabalho — e merece respeito por ele.',
-    hero: 'Trabalhou? Então você tem direitos. E eles têm valor.',
+    hero: 'Trabalhou? Então você tem direitos. E eles têm valor.',
     lead: 'Demissão, salário atrasado, horas que ninguém pagou, humilhação no ambiente de trabalho: a lei protege quem trabalha — mesmo sem carteira assinada. Aqui você entende o que pode cobrar, em linguagem simples.',
     cta: 'A empresa não fez a parte dela? Vamos conversar.',
     direitos: [
@@ -45,7 +45,7 @@ export const areas = {
     nome: 'Direito Previdenciário',
     tag: 'Para quem contribuiu',
     card: 'Aposentadorias, auxílio-doença, BPC/LOAS, pensão por morte, revisões e benefícios negados pelo INSS. Para quem fez a sua parte a vida inteira.',
-    hero: 'Você contribuiu a vida inteira. Agora é a vez do INSS fazer a parte dele.',
+    hero: 'Você contribuiu a vida inteira. Agora é a vez do INSS fazer a parte dele.',
     lead: 'Benefício negado, perícia injusta, aposentadoria com valor menor do que o devido: são situações mais comuns do que deveriam — e quase sempre têm solução administrativa ou judicial. Vamos entender o seu caso.',
     cta: 'O INSS disse não? Isso não é o fim da história.',
     direitos: [

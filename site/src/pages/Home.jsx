@@ -20,7 +20,7 @@ export default function Home() {
     <>
       <Hero variant="home" eyebrow={`Advocacia Trabalhista · Cível · Previdenciária — ${config.cidade}`} image={heroImage} imageAlt={config.nome}>
         <h1 className="h1 serif hero-t">
-          <SafeAccent text="Você" /> cumpriu a sua parte. <em className="hero-em">Agora é a lei que cumpre a dela.</em>
+          <SafeAccent text="Você" /> cumpriu a sua parte. <em className="hero-em">Agora é a lei que cumpre a dela.</em>
         </h1>
         <p className="lead dim" style={{ marginTop: 20 }}>
           Advocacia para gente de verdade — trabalhadores, aposentados, segurados do INSS e consumidores. Com escuta, estratégia e zero juridiquês: você entende cada passo do seu caso, do início ao fim.
@@ -42,7 +42,7 @@ export default function Home() {
           <div>
             <p className="eyebrow">Quem vai cuidar do seu caso</p>
             <h2 className="h2 serif">Prazer, sou a {primeiroNome}.</h2>
-            <p style={{ margin: '8px 0 0', fontSize: 13, letterSpacing: '.04em', color: '#8F7D55', fontWeight: 600 }}>
+            <p style={{ margin: '8px 0 0', fontSize: 13, letterSpacing: '.04em', color: '#8F8052', fontWeight: 600 }}>
               Sócia · @pbarbozaadvocacia · Campinas e região
             </p>
             <p className="lead" style={{ marginTop: 18 }}>
@@ -114,7 +114,7 @@ export default function Home() {
           <h2 className="h2 serif hd-c">Pessoas ouvidas, direitos respeitados.</h2>
           <div className="dgrid">
             {depoimentos.map((d) => (
-              <Card className="card--depo" key={d.nome}>
+              <Card as="figure" className="card--depo" key={d.nome}>
                 <div className="depo-q serif">“</div>
                 <p className="depo-x">{d.txt}</p>
                 <figcaption className="depo-a">

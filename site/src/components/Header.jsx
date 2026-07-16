@@ -32,7 +32,7 @@ export default function Header() {
           </nav>
           <div className="fx ac gap10">
             <a className="btn btn-p btn-sm" href={waUrl} target="_blank" rel="noopener noreferrer">WhatsApp</a>
-            <button className="ham" onClick={() => setMenuOpen((v) => !v)} aria-label="Abrir menu">
+            <button className="ham" type="button" onClick={() => setMenuOpen((v) => !v)} aria-label="Abrir menu" aria-expanded={menuOpen}>
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
                 <path d="M4 7h16M4 12h16M4 17h16" />
               </svg>
