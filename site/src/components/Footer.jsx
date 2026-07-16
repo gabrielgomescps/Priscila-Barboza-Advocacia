@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { config } from '../config';
 import { buildWhatsAppUrl } from '../utils/whatsapp';
-import logo from '../assets/pb-logo.jpg';
+import logo from '../assets/pb-logo-transparent.png';
 import './Footer.css';
 
 export default function Footer() {
@@ -12,7 +12,7 @@ export default function Footer() {
     <footer className="ftr">
       <div className="ct fgrid">
         <div>
-          <img src={logo} alt="Barboza Advocacia" style={{ height: 84, width: 'auto', display: 'block', mixBlendMode: 'screen', margin: '-12px 0 2px -8px' }} />
+          <img src={logo} alt="Barboza Advocacia" style={{ height: 64, width: 'auto', display: 'block', objectFit: 'contain', margin: '0 0 8px -8px' }} />
           <p className="ftr-d">Advocacia trabalhista, cível e previdenciária em {config.cidade} — atendimento presencial e online para todo o Brasil.</p>
           <p className="ftr-d">{config.oab}</p>
         </div>

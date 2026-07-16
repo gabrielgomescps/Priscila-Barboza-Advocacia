@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { config } from '../config';
 import { buildWhatsAppUrl } from '../utils/whatsapp';
-import logo from '../assets/pb-logo.jpg';
+import logo from '../assets/pb-logo-transparent.png';
 import './Header.css';
 
 const NAV_LINKS = [
