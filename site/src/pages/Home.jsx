@@ -3,6 +3,7 @@ import Hero from '../components/Hero';
 import Card from '../components/Card';
 import Accordion from '../components/Accordion';
 import ContactForm from '../components/ContactForm';
+import SafeAccent from '../components/SafeAccent';
 import { config } from '../config';
 import { areas, areaOrder } from '../data/areas';
 import { passos, depoimentos, homeFaq } from '../data/home';
@@ -19,7 +20,7 @@ export default function Home() {
     <>
       <Hero variant="home" eyebrow={`Advocacia Trabalhista · Cível · Previdenciária — ${config.cidade}`} image={heroImage} imageAlt={config.nome}>
         <h1 className="h1 serif hero-t">
-          Você cumpriu a sua parte. <em className="hero-em">Agora é a lei que cumpre a dela.</em>
+          <SafeAccent text="Você" /> cumpriu a sua parte. <em className="hero-em">Agora é a lei que cumpre a dela.</em>
         </h1>
         <p className="lead dim" style={{ marginTop: 20 }}>
           Advocacia para gente de verdade — trabalhadores, aposentados, segurados do INSS e consumidores. Com escuta, estratégia e zero juridiquês: você entende cada passo do seu caso, do início ao fim.

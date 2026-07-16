@@ -1,6 +1,7 @@
 import { useParams, Navigate } from 'react-router-dom';
 import Hero from '../components/Hero';
 import Accordion from '../components/Accordion';
+import SafeAccent from '../components/SafeAccent';
 import { config } from '../config';
 import { getArea } from '../data/areas';
 import { buildWhatsAppUrl } from '../utils/whatsapp';
@@ -17,7 +18,7 @@ export default function AreaPage() {
   return (
     <>
       <Hero variant="area" eyebrow={area.tag}>
-        <h1 className="h1 serif" style={{ maxWidth: 900 }}>{area.hero}</h1>
+        <h1 className="h1 serif" style={{ maxWidth: 900 }}><SafeAccent text={area.hero} /></h1>
         <p className="lead" style={{ marginTop: 18 }}>{area.lead}</p>
         <div className="fx wrap gap12" style={{ marginTop: 28 }}>
           <a className="btn btn-d" href={waUrl} target="_blank" rel="noopener noreferrer">Fale comigo no WhatsApp</a>
@@ -27,7 +28,7 @@ export default function AreaPage() {
       <section className="sec">
         <div className="ct">
           <p className="eyebrow">Direitos mais comuns</p>
-          <h2 className="h2 serif">O que a lei garante — em português claro.</h2>
+          <h2 className="h2 serif">O que a lei garante — em <SafeAccent text="português" /> claro.</h2>
           <div className="dlist">
             {area.direitos.map((d) => (
               <div className="drow" key={d.n}>
@@ -43,7 +44,7 @@ export default function AreaPage() {
       <section className="sec sec-paper">
         <div className="ct">
           <p className="eyebrow">Casos atendidos</p>
-          <h2 className="h2 serif">Situações que chegam até mim com frequência.</h2>
+          <h2 className="h2 serif">Situações que chegam até mim com <SafeAccent text="frequência" />.</h2>
           <div className="chips">
             {area.casos.map((c) => <span className="chip" key={c}>{c}</span>)}
           </div>

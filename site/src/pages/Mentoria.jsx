@@ -1,4 +1,5 @@
 import Hero from '../components/Hero';
+import SafeAccent from '../components/SafeAccent';
 import Card from '../components/Card';
 import Accordion from '../components/Accordion';
 import { config } from '../config';
@@ -21,7 +22,7 @@ export default function Mentoria() {
           A mentoria prática e estratégica que revela o caminho real — o mesmo que percorri para sair do zero, conquistar clientes, formar equipe e viver da advocacia. Sem depender de indicação, sorte ou tentativa e erro.
         </p>
         <p className="serif" style={{ marginTop: 14, fontSize: 23, fontStyle: 'italic', color: '#D9BC85' }}>
-          Se eu consegui, você também consegue.
+          Se eu consegui, <SafeAccent text="você" /> também consegue.
         </p>
         <div className="fx wrap gap12" style={{ marginTop: 30 }}>
           <a className="btn btn-p" href={waMentoria} target="_blank" rel="noopener noreferrer">Quero entrar na mentoria</a>
@@ -53,7 +54,7 @@ export default function Mentoria() {
       <section className="sec sec-paper">
         <div className="ct">
           <p className="eyebrow">O programa</p>
-          <h2 className="h2 serif">Em 4 encontros online, você vai aprender:</h2>
+          <h2 className="h2 serif">Em 4 encontros online, <SafeAccent text="você" /> vai aprender:</h2>
           <div className="igrid">
             {pilares.map((i) => (
               <div className="step" key={i.n}>
