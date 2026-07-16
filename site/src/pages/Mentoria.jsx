@@ -6,6 +6,7 @@ import { config } from '../config';
 import { pqSim, pqNao, pilares, bonus, mentoriaDepoimentos, mentoriaFaq } from '../data/mentoria';
 import { buildWhatsAppUrl } from '../utils/whatsapp';
 import profImage from '../assets/priscila-prof.jpg';
+import heroImage from '../assets/priscila-mentoria.jpg';
 import './Mentoria.css';
 
 export default function Mentoria() {
@@ -13,7 +14,7 @@ export default function Mentoria() {
 
   return (
     <>
-      <Hero variant="mentoria">
+      <Hero variant="mentoria" image={heroImage} imageAlt={config.nome}>
         <span className="mbadge">Método P Barboza · Vagas limitadas</span>
         <h1 className="h1 serif hero-t" style={{ marginTop: 24 }}>
           Novos advogados: <em className="hero-em">do zero ao seu primeiro escritório.</em>
