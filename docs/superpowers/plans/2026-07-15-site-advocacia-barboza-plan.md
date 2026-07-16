@@ -1,6 +1,6 @@
 # Site Advocacia Barboza — Implementation Plan
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
+> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [x]`) syntax for tracking.
 
 **Goal:** Build a React website (Home, Área, Mentoria pages) for Dra. Priscila Barboza's law practice, recreating the approved design spec exactly, with no backend — contact flows open WhatsApp with a pre-filled message.
 
@@ -80,7 +80,7 @@ site/
 - Produces: CSS custom properties on `:root` — `--color-dark`, `--color-gold`, `--color-gold-light`, `--color-bg`, `--color-paper`, `--color-text`, `--font-serif`, `--font-sans` — used by every later task's CSS.
 - Produces: utility classes used everywhere downstream: `.serif`, `.ct`, `.sec`, `.sec-paper`, `.sec-areia`, `.eyebrow`, `.h1`, `.h2`, `.lead`, `.dim`, `.btn`/`.btn-p`/`.btn-d`/`.btn-ol`/`.btn-sm`, `.w100`, `.fx`, `.ac`, `.jb`, `.jc`, `.wrap`, `.gap10`/`.gap12`/`.gap24`.
 
-- [ ] **Step 1: Scaffold the Vite React project**
+- [x] **Step 1: Scaffold the Vite React project**
 
 Run from `D:\Claude\PriscilaBarboza`:
 ```bash
@@ -89,7 +89,7 @@ cd site
 npm install
 ```
 
-- [ ] **Step 2: Install react-router-dom and vitest**
+- [x] **Step 2: Install react-router-dom and vitest**
 
 ```bash
 npm install react-router-dom
@@ -101,7 +101,7 @@ Add to `site/package.json` `"scripts"`:
 "test": "vitest run"
 ```
 
-- [ ] **Step 3: Copy image assets into the project**
+- [x] **Step 3: Copy image assets into the project**
 
 ```bash
 mkdir -p src/assets
@@ -117,7 +117,7 @@ cp "../PB Prof imagem.jpg" src/assets/priscila-prof.jpg
 
 If the scratchpad path is no longer available, re-extract from `D:\Claude\PriscilaBarboza\Website advocacia pessoa física.zip` (`design_handoff_barboza_website/pb-logo.jpg` and `priscila.jpg`) instead.
 
-- [ ] **Step 4: Write design tokens**
+- [x] **Step 4: Write design tokens**
 
 Create `site/src/styles/tokens.css`:
 ```css
@@ -133,7 +133,7 @@ Create `site/src/styles/tokens.css`:
 }
 ```
 
-- [ ] **Step 5: Write base styles**
+- [x] **Step 5: Write base styles**
 
 Create `site/src/styles/base.css`:
 ```css
@@ -180,7 +180,7 @@ a:hover { color: var(--color-gold); }
 }
 ```
 
-- [ ] **Step 6: Wire up index.html with fonts and title**
+- [x] **Step 6: Wire up index.html with fonts and title**
 
 Replace `site/index.html` with:
 ```html
@@ -201,7 +201,7 @@ Replace `site/index.html` with:
 </html>
 ```
 
-- [ ] **Step 7: Import tokens/base CSS in main.jsx**
+- [x] **Step 7: Import tokens/base CSS in main.jsx**
 
 Edit `site/src/main.jsx` so its CSS imports are:
 ```jsx
@@ -220,12 +220,12 @@ createRoot(document.getElementById('root')).render(
 
 Leave the default `App.jsx` from the Vite template as-is for now — it gets replaced in Task 8 (final routing).
 
-- [ ] **Step 8: Verify the build succeeds**
+- [x] **Step 8: Verify the build succeeds**
 
 Run: `npm run build` (from `site/`)
 Expected: build completes with no errors, `dist/` is created.
 
-- [ ] **Step 9: Commit**
+- [x] **Step 9: Commit**
 
 ```bash
 git add site/
@@ -245,7 +245,7 @@ git commit -m "Scaffold Vite React project with design tokens and base styles"
 - Produces: `export const config` object with fields `nome`, `oab`, `cidade`, `whatsapp`, `email`, `publicoMentoria`, `valorMentoria`, `parcelasMentoria`, `garantiaDias` — imported by every component/page task from here on.
 - Produces: `export function buildWhatsAppUrl(whatsapp: string, message: string): string` — imported by `Header`, `Footer`, `Fab`, `ContactForm`, `Home`, `AreaPage`, `Mentoria`.
 
-- [ ] **Step 1: Write the failing test**
+- [x] **Step 1: Write the failing test**
 
 Create `site/src/utils/whatsapp.test.js`:
 ```js
@@ -265,12 +265,12 @@ describe('buildWhatsAppUrl', () => {
 });
 ```
 
-- [ ] **Step 2: Run test to verify it fails**
+- [x] **Step 2: Run test to verify it fails**
 
 Run: `npx vitest run src/utils/whatsapp.test.js`
 Expected: FAIL — `Cannot find module './whatsapp'`
 
-- [ ] **Step 3: Write config.js and whatsapp.js**
+- [x] **Step 3: Write config.js and whatsapp.js**
 
 Create `site/src/config.js`:
 ```js
@@ -296,12 +296,12 @@ export function buildWhatsAppUrl(whatsapp, message) {
 }
 ```
 
-- [ ] **Step 4: Run test to verify it passes**
+- [x] **Step 4: Run test to verify it passes**
 
 Run: `npx vitest run src/utils/whatsapp.test.js`
 Expected: PASS (2 tests)
 
-- [ ] **Step 5: Commit**
+- [x] **Step 5: Commit**
 
 ```bash
 git add site/src/config.js site/src/utils/whatsapp.js site/src/utils/whatsapp.test.js
@@ -320,7 +320,7 @@ git commit -m "Add business config and WhatsApp URL utility"
 - Consumes: nothing (pure data module).
 - Produces: `export const areas` — object keyed by `trabalhista` / `civel` / `previdenciario`, each with `{ nome, tag, card, hero, lead, cta, direitos: [{n,t,d}], casos: [string], faq: [{q,a}] }`. `export const areaOrder` — `['trabalhista', 'civel', 'previdenciario']`. `export function getArea(slug)` — returns the area object or `null`. Consumed by `Home` (task 8) and `AreaPage` (task 9).
 
-- [ ] **Step 1: Write the failing test**
+- [x] **Step 1: Write the failing test**
 
 Create `site/src/data/areas.test.js`:
 ```js
@@ -345,12 +345,12 @@ describe('getArea', () => {
 });
 ```
 
-- [ ] **Step 2: Run test to verify it fails**
+- [x] **Step 2: Run test to verify it fails**
 
 Run: `npx vitest run src/data/areas.test.js`
 Expected: FAIL — `Cannot find module './areas'`
 
-- [ ] **Step 3: Write areas.js**
+- [x] **Step 3: Write areas.js**
 
 Create `site/src/data/areas.js`:
 ```js
@@ -427,12 +427,12 @@ export function getArea(slug) {
 }
 ```
 
-- [ ] **Step 4: Run test to verify it passes**
+- [x] **Step 4: Run test to verify it passes**
 
 Run: `npx vitest run src/data/areas.test.js`
 Expected: PASS (3 tests)
 
-- [ ] **Step 5: Commit**
+- [x] **Step 5: Commit**
 
 ```bash
 git add site/src/data/areas.js site/src/data/areas.test.js
@@ -451,7 +451,7 @@ git commit -m "Add areas content data module"
 - Produces: `<Card as={Tag} className="" ...rest}>` — renders `Tag` (default `'div'`) with `card ${className}` and forwards all other props (e.g. `to`, `onClick`). Consumed by `Home` (task 8) and `Mentoria` (task 10).
 - Produces: `<Accordion items={[{ q, a }]} />` — self-contained open/close state per item. Consumed by `Home`, `AreaPage`, `Mentoria`.
 
-- [ ] **Step 1: Write Card.jsx**
+- [x] **Step 1: Write Card.jsx**
 
 Create `site/src/components/Card.jsx`:
 ```jsx
@@ -466,7 +466,7 @@ export default function Card({ as: Tag = 'div', className = '', children, ...res
 }
 ```
 
-- [ ] **Step 2: Write Card.css**
+- [x] **Step 2: Write Card.css**
 
 Create `site/src/components/Card.css`:
 ```css
@@ -489,7 +489,7 @@ Create `site/src/components/Card.css`:
 .card--depo-light .depo-n { color: var(--color-text); }
 ```
 
-- [ ] **Step 3: Write Accordion.jsx**
+- [x] **Step 3: Write Accordion.jsx**
 
 Create `site/src/components/Accordion.jsx`:
 ```jsx
@@ -515,7 +515,7 @@ export default function Accordion({ items }) {
 }
 ```
 
-- [ ] **Step 4: Write Accordion.css**
+- [x] **Step 4: Write Accordion.css**
 
 Create `site/src/components/Accordion.css`:
 ```css
@@ -526,12 +526,12 @@ Create `site/src/components/Accordion.css`:
 .fa { margin: 0; padding: 0 40px 22px 0; font-size: 15px; line-height: 1.72; color: #5B5445; max-width: 720px; }
 ```
 
-- [ ] **Step 5: Verify the build succeeds**
+- [x] **Step 5: Verify the build succeeds**
 
 Run: `npm run build` (from `site/`)
 Expected: build completes with no errors (these components aren't imported anywhere yet, so this only checks for syntax errors — Vite still compiles unreferenced files if you temporarily import them; skip if build ignores unused files, and instead run `npx eslint src/components/Card.jsx src/components/Accordion.jsx` if ESLint is configured, otherwise proceed to Task 5 where they're consumed for the first real check).
 
-- [ ] **Step 6: Commit**
+- [x] **Step 6: Commit**
 
 ```bash
 git add site/src/components/Card.jsx site/src/components/Card.css site/src/components/Accordion.jsx site/src/components/Accordion.css
@@ -548,7 +548,7 @@ git commit -m "Add Card and Accordion components"
 **Interfaces:**
 - Produces: `<Hero variant="home"|"area"|"mentoria" eyebrow={string} image={url} imageAlt={string}>{children}</Hero>`. Consumed by `Home`, `AreaPage`, `Mentoria` (tasks 8-10).
 
-- [ ] **Step 1: Write Hero.jsx**
+- [x] **Step 1: Write Hero.jsx**
 
 Create `site/src/components/Hero.jsx`:
 ```jsx
@@ -574,7 +574,7 @@ export default function Hero({ variant = 'home', eyebrow, image, imageAlt, child
 }
 ```
 
-- [ ] **Step 2: Write Hero.css**
+- [x] **Step 2: Write Hero.css**
 
 Create `site/src/components/Hero.css`:
 ```css
@@ -604,7 +604,7 @@ Create `site/src/components/Hero.css`:
 }
 ```
 
-- [ ] **Step 3: Commit**
+- [x] **Step 3: Commit**
 
 ```bash
 git add site/src/components/Hero.jsx site/src/components/Hero.css
@@ -626,7 +626,7 @@ git commit -m "Add Hero component"
 - Consumes: `config` (Task 2), `buildWhatsAppUrl` (Task 2).
 - Produces: `<Header />`, `<Footer />`, `<Fab />` — no props, self-contained. Consumed by `App.jsx` for the rest of the plan.
 
-- [ ] **Step 1: Write Header.jsx**
+- [x] **Step 1: Write Header.jsx**
 
 Create `site/src/components/Header.jsx`:
 ```jsx
@@ -684,7 +684,7 @@ export default function Header() {
 }
 ```
 
-- [ ] **Step 2: Write Header.css**
+- [x] **Step 2: Write Header.css**
 
 Create `site/src/components/Header.css`:
 ```css
@@ -706,7 +706,7 @@ Create `site/src/components/Header.css`:
 }
 ```
 
-- [ ] **Step 3: Write Footer.jsx**
+- [x] **Step 3: Write Footer.jsx**
 
 Create `site/src/components/Footer.jsx`:
 ```jsx
@@ -762,7 +762,7 @@ export default function Footer() {
 }
 ```
 
-- [ ] **Step 4: Write Footer.css**
+- [x] **Step 4: Write Footer.css**
 
 Create `site/src/components/Footer.css`:
 ```css
@@ -779,7 +779,7 @@ Create `site/src/components/Footer.css`:
 }
 ```
 
-- [ ] **Step 5: Write Fab.jsx**
+- [x] **Step 5: Write Fab.jsx**
 
 Create `site/src/components/Fab.jsx`:
 ```jsx
@@ -800,7 +800,7 @@ export default function Fab() {
 }
 ```
 
-- [ ] **Step 6: Write Fab.css**
+- [x] **Step 6: Write Fab.css**
 
 Create `site/src/components/Fab.css`:
 ```css
@@ -808,7 +808,7 @@ Create `site/src/components/Fab.css`:
 .fab:hover { background: var(--color-gold); color: #FFFDF8; transform: translateY(-3px); }
 ```
 
-- [ ] **Step 7: Wire a minimal App shell so Header/Footer/Fab are visible**
+- [x] **Step 7: Wire a minimal App shell so Header/Footer/Fab are visible**
 
 Replace `site/src/App.jsx` with:
 ```jsx
@@ -848,12 +848,12 @@ createRoot(document.getElementById('root')).render(
 );
 ```
 
-- [ ] **Step 8: Verify the build succeeds**
+- [x] **Step 8: Verify the build succeeds**
 
 Run: `npm run build` (from `site/`)
 Expected: build completes with no errors.
 
-- [ ] **Step 9: Commit**
+- [x] **Step 9: Commit**
 
 ```bash
 git add site/src/components/Header.jsx site/src/components/Header.css site/src/components/Footer.jsx site/src/components/Footer.css site/src/components/Fab.jsx site/src/components/Fab.css site/src/App.jsx site/src/main.jsx
@@ -873,7 +873,7 @@ git commit -m "Add Header, Footer, Fab and wire minimal app shell with routing"
 - Consumes: `config`, `buildWhatsAppUrl` (Task 2).
 - Produces: `export function buildContactMessage(advogadaNome, { nome, email, zap, area, msg })` returning a formatted string. Produces: `<ContactForm />` — no props, self-contained. Consumed by `Home` (Task 8).
 
-- [ ] **Step 1: Write the failing test**
+- [x] **Step 1: Write the failing test**
 
 Create `site/src/utils/contactMessage.test.js`:
 ```js
@@ -907,12 +907,12 @@ describe('buildContactMessage', () => {
 });
 ```
 
-- [ ] **Step 2: Run test to verify it fails**
+- [x] **Step 2: Run test to verify it fails**
 
 Run: `npx vitest run src/utils/contactMessage.test.js`
 Expected: FAIL — `Cannot find module './contactMessage'`
 
-- [ ] **Step 3: Write contactMessage.js**
+- [x] **Step 3: Write contactMessage.js**
 
 Create `site/src/utils/contactMessage.js`:
 ```js
@@ -921,12 +921,12 @@ export function buildContactMessage(advogadaNome, { nome, email, zap, area, msg 
 }
 ```
 
-- [ ] **Step 4: Run test to verify it passes**
+- [x] **Step 4: Run test to verify it passes**
 
 Run: `npx vitest run src/utils/contactMessage.test.js`
 Expected: PASS (2 tests)
 
-- [ ] **Step 5: Write ContactForm.jsx**
+- [x] **Step 5: Write ContactForm.jsx**
 
 Create `site/src/components/ContactForm.jsx`:
 ```jsx
@@ -985,7 +985,7 @@ export default function ContactForm() {
 }
 ```
 
-- [ ] **Step 6: Write ContactForm.css**
+- [x] **Step 6: Write ContactForm.css**
 
 Create `site/src/components/ContactForm.css`:
 ```css
@@ -1000,7 +1000,7 @@ Create `site/src/components/ContactForm.css`:
 }
 ```
 
-- [ ] **Step 7: Commit**
+- [x] **Step 7: Commit**
 
 ```bash
 git add site/src/utils/contactMessage.js site/src/utils/contactMessage.test.js site/src/components/ContactForm.jsx site/src/components/ContactForm.css
@@ -1019,7 +1019,7 @@ git commit -m "Add ContactForm component and contact message utility"
 - Consumes: `Hero`, `Card`, `Accordion`, `ContactForm` (Tasks 4, 5, 7), `config`, `buildWhatsAppUrl` (Task 2), `areas`, `areaOrder` (Task 3).
 - Produces: `export default function Home()` — consumed by `App.jsx` routing in Task 11.
 
-- [ ] **Step 1: Write data/home.js**
+- [x] **Step 1: Write data/home.js**
 
 Create `site/src/data/home.js`:
 ```js
@@ -1048,7 +1048,7 @@ export const homeFaq = [
 ];
 ```
 
-- [ ] **Step 2: Write Home.jsx**
+- [x] **Step 2: Write Home.jsx**
 
 Create `site/src/pages/Home.jsx`:
 ```jsx
@@ -1209,7 +1209,7 @@ export default function Home() {
 }
 ```
 
-- [ ] **Step 3: Write Home.css**
+- [x] **Step 3: Write Home.css**
 
 Create `site/src/pages/Home.css`:
 ```css
@@ -1245,7 +1245,7 @@ Create `site/src/pages/Home.css`:
 }
 ```
 
-- [ ] **Step 4: Temporarily route Home so the build check is meaningful**
+- [x] **Step 4: Temporarily route Home so the build check is meaningful**
 
 Edit `site/src/App.jsx` to render `<Home />` instead of the placeholder `<main>` block (this is superseded by full routing in Task 11, but gives an immediate visual check now):
 ```jsx
@@ -1268,12 +1268,12 @@ export default function App() {
 }
 ```
 
-- [ ] **Step 5: Verify the build succeeds**
+- [x] **Step 5: Verify the build succeeds**
 
 Run: `npm run build` (from `site/`)
 Expected: build completes with no errors.
 
-- [ ] **Step 6: Commit**
+- [x] **Step 6: Commit**
 
 ```bash
 git add site/src/data/home.js site/src/pages/Home.jsx site/src/pages/Home.css site/src/App.jsx
@@ -1291,7 +1291,7 @@ git commit -m "Add Home page"
 - Consumes: `useParams`/`Navigate` from `react-router-dom`, `Hero`, `Accordion` (Tasks 5, 4), `config`, `buildWhatsAppUrl` (Task 2), `getArea` (Task 3).
 - Produces: `export default function AreaPage()` reading `:area` from the route — consumed by `App.jsx` routing in Task 11.
 
-- [ ] **Step 1: Write AreaPage.jsx**
+- [x] **Step 1: Write AreaPage.jsx**
 
 Create `site/src/pages/AreaPage.jsx`:
 ```jsx
@@ -1369,7 +1369,7 @@ export default function AreaPage() {
 }
 ```
 
-- [ ] **Step 2: Write AreaPage.css**
+- [x] **Step 2: Write AreaPage.css**
 
 Create `site/src/pages/AreaPage.css`:
 ```css
@@ -1388,12 +1388,12 @@ Create `site/src/pages/AreaPage.css`:
 }
 ```
 
-- [ ] **Step 3: Verify the build succeeds**
+- [x] **Step 3: Verify the build succeeds**
 
 Run: `npm run build` (from `site/`)
 Expected: build completes with no errors (page not routed yet — this only checks syntax; full route check happens in Task 11).
 
-- [ ] **Step 4: Commit**
+- [x] **Step 4: Commit**
 
 ```bash
 git add site/src/pages/AreaPage.jsx site/src/pages/AreaPage.css
@@ -1412,7 +1412,7 @@ git commit -m "Add AreaPage"
 - Consumes: `Hero`, `Card`, `Accordion` (Tasks 5, 4), `config`, `buildWhatsAppUrl` (Task 2).
 - Produces: `export default function Mentoria()` — consumed by `App.jsx` routing in Task 11.
 
-- [ ] **Step 1: Write data/mentoria.js**
+- [x] **Step 1: Write data/mentoria.js**
 
 Create `site/src/data/mentoria.js`:
 ```js
@@ -1454,7 +1454,7 @@ export const mentoriaFaq = [
 ];
 ```
 
-- [ ] **Step 2: Write Mentoria.jsx**
+- [x] **Step 2: Write Mentoria.jsx**
 
 Create `site/src/pages/Mentoria.jsx`:
 ```jsx
@@ -1590,7 +1590,7 @@ export default function Mentoria() {
 }
 ```
 
-- [ ] **Step 3: Write Mentoria.css**
+- [x] **Step 3: Write Mentoria.css**
 
 Create `site/src/pages/Mentoria.css`:
 ```css
@@ -1618,12 +1618,12 @@ Create `site/src/pages/Mentoria.css`:
 }
 ```
 
-- [ ] **Step 4: Verify the build succeeds**
+- [x] **Step 4: Verify the build succeeds**
 
 Run: `npm run build` (from `site/`)
 Expected: build completes with no errors.
 
-- [ ] **Step 5: Commit**
+- [x] **Step 5: Commit**
 
 ```bash
 git add site/src/data/mentoria.js site/src/pages/Mentoria.jsx site/src/pages/Mentoria.css
@@ -1641,7 +1641,7 @@ git commit -m "Add Mentoria page"
 - Consumes: `Home` (Task 8), `AreaPage` (Task 9), `Mentoria` (Task 10), `react-router-dom`'s `Routes`/`Route`/`Navigate`/`useLocation`.
 - Produces: the complete routed app — this is the final integration point; nothing downstream depends on it.
 
-- [ ] **Step 1: Replace App.jsx with full routing**
+- [x] **Step 1: Replace App.jsx with full routing**
 
 Replace `site/src/App.jsx` with:
 ```jsx
@@ -1692,24 +1692,24 @@ export default function App() {
 }
 ```
 
-- [ ] **Step 2: Run all unit tests**
+- [x] **Step 2: Run all unit tests**
 
 Run: `npx vitest run` (from `site/`)
 Expected: PASS — all tests from Tasks 2, 3, and 7 (7 tests total: 2 whatsapp, 3 areas, 2 contactMessage).
 
-- [ ] **Step 3: Verify the build succeeds**
+- [x] **Step 3: Verify the build succeeds**
 
 Run: `npm run build` (from `site/`)
 Expected: build completes with no errors.
 
-- [ ] **Step 4: Commit**
+- [x] **Step 4: Commit**
 
 ```bash
 git add site/src/App.jsx
 git commit -m "Wire full routing with scroll-to-hash and 404 redirect"
 ```
 
-- [ ] **Step 5: Manual visual verification**
+- [x] **Step 5: Manual visual verification**
 
 Use the `run` skill (or `npm run dev` + open a browser) to check, at minimum:
 1. `/` — hero image loads, mobile menu opens/closes, all 3 area cards link correctly, FAQ accordion opens/closes, submitting the contact form opens a WhatsApp tab with a pre-filled message.
@@ -1727,3 +1727,13 @@ Report back with a screenshot of the Home page and confirmation that navigation 
 - **Spec coverage:** Every section of the approved spec (routes, pages/sections, components, config, images, responsiveness, no-backend contact flow) maps to a task above. Testing section of the spec ("sem framework automatizado... verificação será visual") is honored: Vitest covers only pure logic (Tasks 2, 3, 7), and Task 11 Step 5 is the manual visual pass.
 - **Placeholder scan:** No TBD/TODO markers; all code blocks are complete and runnable as written.
 - **Type/name consistency:** `buildWhatsAppUrl(whatsapp, message)` (Task 2) is called identically in `Header`, `Footer`, `Fab`, `ContactForm`, `Home`, `AreaPage`, `Mentoria`. `getArea(slug)` (Task 3) and `areaOrder` are used identically in `Home` and `AreaPage`. `Card`'s `as`/`className` props (Task 4) are used consistently in `Home` and `Mentoria`. `Accordion`'s `items={[{q,a}]}` shape (Task 4) matches the data shape produced in `areas.js`, `home.js`, and `mentoria.js`.
+
+## Verification (2026-07-16)
+
+All 11 tasks confirmed implemented and committed (`git log` in `D:\Claude\PriscilaBarboza` shows one commit per task through `9b73e4a`). Re-ran verification in this session:
+- `npx vitest run` — 8/8 tests pass (whatsapp, areas, contactMessage).
+- `npm run build` — succeeds, `dist/` produced with no errors.
+- Manual browser pass via the `pb-site` dev server (`localhost:5173`): Home, `/area/civel`, `/mentoria` all render the correct copy; `/area/inexistente` redirects to Home; FAQ accordion opens and closes; WhatsApp/Fab/footer links all resolve to correct `wa.me`/`mailto:` URLs with proper message encoding; at 375px viewport the desktop nav hides, the hamburger appears, and the mobile menu opens with all 6 links.
+- No console errors observed.
+
+Site is feature-complete per the approved design handoff.
