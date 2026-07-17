@@ -18,7 +18,7 @@ export default function Home() {
 
   return (
     <>
-      <Hero variant="home" eyebrow={`Advocacia Trabalhista · Cível · Previdenciária — ${config.cidade}`} image={heroImage} imageAlt={config.nome}>
+      <Hero variant="home" eyebrow="Advocacia Trabalhista · Cível · Previdenciária" image={heroImage} imageAlt={config.nome}>
         <h1 className="h1 serif hero-t">
           <SafeAccent text="Você" /> cumpriu a sua parte. <em className="hero-em">Agora é a lei que cumpre a dela.</em>
         </h1>
