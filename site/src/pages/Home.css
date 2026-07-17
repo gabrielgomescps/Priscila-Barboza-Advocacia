@@ -13,7 +13,7 @@
 .step-n { font-size: 38px; color: var(--color-gold); line-height: 1; }
 .step-t { display: block; font-size: 16px; font-weight: 600; margin: 12px 0 0; }
 .step-d { margin: 6px 0 0; font-size: 14.5px; line-height: 1.65; color: #615A4B; }
-.depo-band { background: var(--color-dark); color: #F5EFE3; }
+.depo-band { background: var(--color-dark); color: #F5EFE3; border-top: var(--hairline-gold); border-bottom: var(--hairline-gold); }
 .hd-c { color: #FBF6EA; }
 .dgrid { display: grid; gap: 18px; margin: 40px 0 0; }
 .dnote { font-size: 12px; color: rgba(247,243,235,.4); margin: 22px 0 0; }

@@ -10,6 +10,10 @@
   --color-bg: #F7F3EB;
   --color-paper: #FFFCF5;
   --color-text: #241F16;
-  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-serif: 'EB Garamond', 'Cormorant Garamond', Georgia, serif;
   --font-sans: 'Instrument Sans', system-ui, sans-serif;
+  /* Depth + framing accents used across components */
+  --shadow-gold: 0 6px 18px rgba(190,167,91,.32);
+  --hairline-gold: 1px solid rgba(223,206,144,.28);
+  --gradient-gold: linear-gradient(160deg, #CBB56B 0%, #BEA75B 55%, #A89350 100%);
 }
