@@ -32,7 +32,7 @@ export default function Home() {
         <p className="hero-note">{config.oab} · Atendimento presencial em {config.cidade} e online para todo o Brasil</p>
       </Hero>
 
-      <section className="sec bg-photo bg-tribunal">
+      <section className="sec">
         <div className="ct sobre-grid">
           <div className="foto-frame">
             <div className="foto-in">

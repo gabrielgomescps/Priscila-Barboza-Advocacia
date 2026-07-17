@@ -72,7 +72,7 @@ export default function Mentoria() {
         </div>
       </section>
 
-      <section className="sec bg-photo bg-tribunal">
+      <section className="sec">
         <div className="ct sobre-grid">
           <div className="foto-frame">
             <div className="foto-in">
@@ -89,7 +89,7 @@ export default function Mentoria() {
         </div>
       </section>
 
-      <section className="sec sec-paper bg-photo bg-mesa">
+      <section className="sec sec-paper bg-photo bg-tribunal">
         <div className="ct">
           <p className="eyebrow">Quem já passou por aqui</p>
           <h2 className="h2 serif">Resultados de quem colocou em prática.</h2>
@@ -106,7 +106,7 @@ export default function Mentoria() {
         </div>
       </section>
 
-      <section className="sec sec-areia bg-photo bg-tribunal" id="investimento">
+      <section className="sec sec-areia bg-photo bg-mesa" id="investimento">
         <div className="ct">
           <p className="eyebrow">Investimento</p>
           <h2 className="h2 serif">Um passo que se paga no primeiro cliente.</h2>
@@ -120,7 +120,7 @@ export default function Mentoria() {
         </div>
       </section>
 
-      <section className="sec bg-photo bg-mesa">
+      <section className="sec bg-photo bg-tribunal">
         <div className="ct">
           <p className="eyebrow">Dúvidas sobre a mentoria</p>
           <h2 className="h2 serif">Antes de decidir, esclareça tudo.</h2>
