@@ -6,20 +6,6 @@ body {
   color: var(--color-text);
   -webkit-font-smoothing: antialiased;
 }
-/* Blurred courtroom backdrop filling the otherwise-empty page background.
-   Fixed layer (not background-attachment, which mobile Safari ignores);
-   sections with their own solid background paint over it, so it only
-   shows through the beige "empty" areas and never mixes with photos. */
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  background: url('../assets/tribunal.jpg') center / cover no-repeat;
-  opacity: 0.2;
-  filter: blur(1.5px) saturate(0.8);
-  pointer-events: none;
-}
 a { color: var(--color-dark); text-decoration: none; }
 a:hover { color: var(--color-gold); }
 /* Anchor targets (#areas, #contato, #investimento) must clear the fixed header */
@@ -29,6 +15,25 @@ a:hover { color: var(--color-gold); }
 .sec { padding: 72px 0; }
 .sec-paper { background: var(--color-paper); border-top: 1px solid rgba(22,19,14,.07); border-bottom: 1px solid rgba(22,19,14,.07); }
 .sec-areia { background: #ECE3D0; }
+/* Faint law-office photo textures filling the light sections' backgrounds.
+   The two photos (courtroom / desk) alternate down each page. Kept low-opacity
+   and blurred behind content — which sits at z-index 1 — so text stays crisp. */
+.bg-photo { position: relative; overflow: hidden; }
+.bg-photo > * { position: relative; z-index: 1; }
+.bg-photo::before {
+  content: "";
+  position: absolute;
+  inset: -18px; /* bleed so the blur has no visible edge fringe */
+  z-index: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: .12;
+  filter: saturate(.72) blur(2px);
+  pointer-events: none;
+}
+.bg-tribunal::before { background-image: url('../assets/tribunal.jpg'); }
+.bg-mesa::before { background-image: url('../assets/mesa-advocacia.jpg'); }
 .eyebrow { display: flex; align-items: flex-start; gap: 12px; letter-spacing: .2em; font-size: 12.5px; font-weight: 600; text-transform: uppercase; color: var(--color-gold-deep); margin: 0; }
 /* Rule sits on the first text line even when the eyebrow wraps */
 .eyebrow::before { content: ""; width: 28px; height: 1px; background: var(--color-gold); flex: none; margin-top: .55em; }

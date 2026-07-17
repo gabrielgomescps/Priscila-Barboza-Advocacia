@@ -32,7 +32,7 @@ export default function Home() {
         <p className="hero-note">{config.oab} · Atendimento presencial em {config.cidade} e online para todo o Brasil</p>
       </Hero>
 
-      <section className="sec">
+      <section className="sec bg-photo bg-tribunal">
         <div className="ct sobre-grid">
           <div className="foto-frame">
             <div className="foto-in">
@@ -75,7 +75,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="sec sec-paper" id="areas">
+      <section className="sec sec-paper bg-photo bg-mesa" id="areas">
         <div className="ct">
           <p className="eyebrow">Áreas de atuação</p>
           <h2 className="h2 serif">Onde posso te ajudar.</h2>
@@ -92,7 +92,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="sec">
+      <section className="sec bg-photo bg-tribunal">
         <div className="ct">
           <p className="eyebrow">Como funciona o atendimento</p>
           <h2 className="h2 serif">Um caminho claro, do primeiro contato à decisão.</h2>
@@ -127,7 +127,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="sec">
+      <section className="sec bg-photo bg-mesa">
         <div className="ct">
           <p className="eyebrow">Dúvidas frequentes</p>
           <h2 className="h2 serif">Perguntas que escuto todos os dias.</h2>
@@ -135,7 +135,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="sec sec-areia" id="contato">
+      <section className="sec sec-areia bg-photo bg-tribunal" id="contato">
         <div className="ct cgrid">
           <div>
             <p className="eyebrow">Contato</p>

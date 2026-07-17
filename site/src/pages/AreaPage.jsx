@@ -25,7 +25,7 @@ export default function AreaPage() {
         </div>
       </Hero>
 
-      <section className="sec">
+      <section className="sec bg-photo bg-tribunal">
         <div className="ct">
           <p className="eyebrow">Direitos mais comuns</p>
           <h2 className="h2 serif">O que a lei garante — em <SafeAccent text="português" /> claro.</h2>
@@ -41,7 +41,7 @@ export default function AreaPage() {
         </div>
       </section>
 
-      <section className="sec sec-paper">
+      <section className="sec sec-paper bg-photo bg-mesa">
         <div className="ct">
           <p className="eyebrow">Casos atendidos</p>
           <h2 className="h2 serif">Situações que chegam até mim com <SafeAccent text="frequência" />.</h2>
@@ -51,7 +51,7 @@ export default function AreaPage() {
         </div>
       </section>
 
-      <section className="sec">
+      <section className="sec bg-photo bg-tribunal">
         <div className="ct">
           <p className="eyebrow">Dúvidas desta área</p>
           <h2 className="h2 serif">O que costumam me perguntar.</h2>
