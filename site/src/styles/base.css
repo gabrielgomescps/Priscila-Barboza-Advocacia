@@ -16,8 +16,8 @@ body::before {
   inset: 0;
   z-index: -1;
   background: url('../assets/tribunal.jpg') center / cover no-repeat;
-  opacity: 0.13;
-  filter: blur(3px) saturate(0.75);
+  opacity: 0.2;
+  filter: blur(1.5px) saturate(0.8);
   pointer-events: none;
 }
 a { color: var(--color-dark); text-decoration: none; }
