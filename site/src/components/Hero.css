@@ -3,8 +3,6 @@
 .hero-ov { position: absolute; inset: 0; background: linear-gradient(97deg,rgba(13,10,6,.55) 0%,rgba(13,10,6,.3) 55%,rgba(26,20,11,.16) 100%); }
 .hero-c { position: relative; z-index: 2; max-width: 640px; }
 .hero .eyebrow { color: var(--color-gold-light); }
-/* Hero eyebrows drop the leading rule and sit flush-left with the headline */
-.hero .eyebrow::before { display: none; }
 .hero-t { color: #FBF6EA; max-width: 860px; }
 .hero-em { color: var(--color-gold-light); font-style: italic; font-weight: 500; }
 .hero-note { font-size: 13px; color: rgba(245,239,227,.55); margin: 20px 0 0; }
