@@ -15,7 +15,7 @@ export default function Mentoria() {
   return (
     <>
       <Hero variant="mentoria" image={heroImage} imageAlt={config.nome}>
-        <span className="mbadge">Método P Barboza · Vagas limitadas</span>
+        <span className="mbadge">Método Priscila Barboza · Vagas limitadas</span>
         <h1 className="h1 serif hero-t" style={{ marginTop: 24 }}>
           Novos advogados: <em className="hero-em">do zero ao seu primeiro escritório.</em>
         </h1>
