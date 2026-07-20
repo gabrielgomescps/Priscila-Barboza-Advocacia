@@ -1,4 +1,4 @@
-.hdr { position: fixed; top: 0; left: 0; right: 0; z-index: 50; background: rgba(13,11,8,.95); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(190,167,91,.28); }
+.hdr { position: fixed; top: 0; left: 0; right: 0; z-index: 50; background: rgba(13,11,8,.95); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(199,163,67,.28); }
 .hdr-i { height: 66px; }
 .logo-img { height: 46px; width: auto; object-fit: contain; display: block; }
 .logo { text-decoration: none; }
@@ -6,7 +6,7 @@
 .nav-l { cursor: pointer; font-size: 14px; font-weight: 500; text-decoration: none; color: #D8CEB8; }
 .nav-l:hover { color: var(--color-gold-light); }
 .ham { display: inline-flex; background: none; border: 0; cursor: pointer; padding: 8px; color: #EDE4D0; }
-.mmenu { position: fixed; top: 66px; left: 0; right: 0; z-index: 49; background: #14110B; border-bottom: 1px solid rgba(190,167,91,.3); padding: 8px 22px 18px; display: flex; flex-direction: column; box-shadow: 0 24px 40px rgba(0,0,0,.45); }
+.mmenu { position: fixed; top: 66px; left: 0; right: 0; z-index: 49; background: #14110B; border-bottom: 1px solid rgba(199,163,67,.3); padding: 8px 22px 18px; display: flex; flex-direction: column; box-shadow: 0 24px 40px rgba(0,0,0,.45); }
 .mm-l { padding: 14px 2px; font-size: 16px; text-decoration: none; color: #EDE4D0; border-bottom: 1px solid rgba(240,233,216,.12); cursor: pointer; font-weight: 500; }
 @media (min-width: 920px) {
   .hdr-i { height: 74px; }

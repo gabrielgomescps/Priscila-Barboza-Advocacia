@@ -1,19 +1,22 @@
 :root {
-  /* Golds hue-matched to the champagne tones sampled from the firm's logo
-     (logo mid #DACFA6 / light #F5EABF, hue ~46-48°), darkened as needed
-     for button and text contrast. */
+  /* Rich metallic gold palette, referenced from the luxury gilt frame
+     artwork supplied by the client (classic gold: bright #F6E08A highlights
+     over #C7A343 body and #8C6D1F shadows), darkened as needed for button
+     and text contrast. */
   --color-dark: #16130E;
-  --color-gold: #BEA75B;
-  --color-gold-light: #DFCE90;
-  --color-gold-deep: #A5904A;
-  --color-gold-hover: #8A7A42;
+  --color-gold: #C7A343;
+  --color-gold-light: #E9CE79;
+  --color-gold-deep: #9C7E2A;
+  --color-gold-hover: #8A6E24;
   --color-bg: #F7F3EB;
   --color-paper: #FFFCF5;
   --color-text: #241F16;
   --font-serif: 'EB Garamond', 'Cormorant Garamond', Georgia, serif;
   --font-sans: 'Instrument Sans', system-ui, sans-serif;
   /* Depth + framing accents used across components */
-  --shadow-gold: 0 6px 18px rgba(190,167,91,.32);
-  --hairline-gold: 1px solid rgba(223,206,144,.28);
-  --gradient-gold: linear-gradient(160deg, #CBB56B 0%, #BEA75B 55%, #A89350 100%);
+  --shadow-gold: 0 6px 18px rgba(199,163,67,.35);
+  --hairline-gold: 1px solid rgba(233,206,121,.3);
+  --gradient-gold: linear-gradient(160deg, #EED88A 0%, #C7A343 55%, #96751F 100%);
+  /* Beveled gilt-frame gradient for portrait cards */
+  --gradient-frame: linear-gradient(145deg, #F6E08A 0%, #C7A343 28%, #8C6D1F 52%, #EAD07C 76%, #A9852D 100%);
 }

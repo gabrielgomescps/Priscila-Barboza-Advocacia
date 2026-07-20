@@ -74,9 +74,13 @@ export default function Mentoria() {
 
       <section className="sec">
         <div className="ct sobre-grid">
-          <div className="foto-frame">
-            <div className="foto-in">
-              <img src={profImage} alt={config.nome} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+          <div className="foto-lux">
+            <div className="foto-lux-in">
+              <img className="foto-lux-img" src={profImage} alt={config.nome} />
+              <div className="foto-lux-plaque">
+                <p className="foto-lux-nome serif">{config.nome}</p>
+                <p className="foto-lux-esp">Mentora · Método Priscila Barboza</p>
+              </div>
             </div>
           </div>
           <div>

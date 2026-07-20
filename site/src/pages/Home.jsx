@@ -14,7 +14,6 @@ import './Home.css';
 
 export default function Home() {
   const waHero = buildWhatsAppUrl(config.whatsapp, `Olá, ${config.nome}! Vim pelo site e gostaria de conversar sobre o meu caso.`);
-  const primeiroNome = config.nome.replace(/^dra?\.?\s*/i, '').split(/\s+/)[0];
 
   return (
     <>
@@ -34,17 +33,17 @@ export default function Home() {
 
       <section className="sec">
         <div className="ct sobre-grid">
-          <div className="foto-frame">
-            <div className="foto-in">
-              <img src={profImage} alt={config.nome} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+          <div className="foto-lux">
+            <div className="foto-lux-in">
+              <img className="foto-lux-img" src={profImage} alt={config.nome} />
+              <div className="foto-lux-plaque">
+                <p className="foto-lux-nome serif">{config.nome}</p>
+                <p className="foto-lux-esp">Trabalhista · Cível · Previdenciário</p>
+              </div>
             </div>
           </div>
           <div>
-            <p className="eyebrow">Quem vai cuidar do seu caso</p>
-            <h2 className="h2 serif">Prazer, sou a {primeiroNome}.</h2>
-            <p style={{ margin: '8px 0 0', fontSize: 13, letterSpacing: '.04em', color: '#8F8052', fontWeight: 600 }}>
-              Sócia · @pbarbozaadvocacia · Campinas e região
-            </p>
+            <h2 className="h2 serif">Quem vai cuidar do seu caso</h2>
             <p className="lead" style={{ marginTop: 18 }}>
               {config.nome} — {config.oab}. Sócia do P Barboza Advocacia, dedica-se à defesa de trabalhadores, segurados do INSS e consumidores em {config.cidade} e em todo o Brasil. Aqui, cada pessoa é ouvida antes de virar processo.
             </p>
