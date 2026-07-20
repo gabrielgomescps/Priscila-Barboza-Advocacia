@@ -1,16 +1,19 @@
-# React + Vite
+# Site — Dra. Priscila Barboza Advocacia
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Site institucional (Vite + React + React Router) para a advogada Priscila Barboza — áreas Trabalhista, Cível e Previdenciário — e a página de vendas da Mentoria para novos advogados.
 
-Currently, two official plugins are available:
+**No ar:** https://site-peach-delta-19.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Desenvolvimento
 
-## React Compiler
+```
+npm install
+npm run dev      # servidor local com HMR
+npm run lint     # oxlint
+npm test         # vitest
+npm run build    # build de produção em dist/
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Deploy
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Publicado na Vercel, conectado a este repositório — todo push em `master` gera um deploy automático de produção. O `vercel.json` reescreve todas as rotas para `index.html`, necessário para o roteamento client-side do React Router funcionar em acessos diretos (`/mentoria`, `/area/:area`).
