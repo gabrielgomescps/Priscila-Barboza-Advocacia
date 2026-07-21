@@ -8,6 +8,12 @@
 .ham { display: inline-flex; background: none; border: 0; cursor: pointer; padding: 8px; color: #EDE4D0; }
 .mmenu { position: fixed; top: 66px; left: 0; right: 0; z-index: 49; background: #14110B; border-bottom: 1px solid rgba(199,163,67,.3); padding: 8px 22px 18px; display: flex; flex-direction: column; box-shadow: 0 24px 40px rgba(0,0,0,.45); }
 .mm-l { padding: 14px 2px; font-size: 16px; text-decoration: none; color: #EDE4D0; border-bottom: 1px solid rgba(240,233,216,.12); cursor: pointer; font-weight: 500; }
+/* On very narrow phones the wide logo lockup would touch the WhatsApp button */
+@media (max-width: 360px) {
+  .logo-img { height: 40px; }
+  .hdr .btn-sm { padding: 11px 13px; }
+  .ham { padding: 8px 4px 8px 8px; }
+}
 @media (min-width: 920px) {
   .hdr-i { height: 74px; }
   .logo-img { height: 56px; }
