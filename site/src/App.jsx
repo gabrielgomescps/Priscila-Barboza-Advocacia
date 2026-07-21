@@ -30,7 +30,7 @@ export default function App() {
     <>
       <Header />
       <ScrollToHash />
-      <main style={{ paddingTop: 66 }}>
+      <main>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/area/:area" element={<AreaPage />} />
